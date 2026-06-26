@@ -14,7 +14,6 @@
 
 </div>
 
-Apenas um Desenvolvedor tranquilo
 
 <div align="center">
 <img src="https://lanyard.cnrad.dev/api/1470186163565236255?theme=dark&bg=0d1117&animated=true&hideDiscrim=true&borderRadius=12px"/>
